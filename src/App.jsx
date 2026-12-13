@@ -4,6 +4,7 @@ import Hero from './components/Hero';
 import PlaneFilter from './components/PlaneFilter';
 import PlaneSection from './components/PlaneSection';
 import ComparisonTable from './components/ComparisonTable';
+import FlightCalculator from './components/FlightCalculator';
 import Quiz from './components/Quiz';
 import ContactForm from './components/ContactForm';
 import Footer from './components/Footer';
@@ -49,6 +50,8 @@ export default function App() {
         ))}
 
         <ComparisonTable rows={COMPARISON_ROWS} />
+
+        <FlightCalculator />
 
         <Quiz questions={QUIZ_QUESTIONS} />
 

@@ -35,6 +35,11 @@ export default function Header({ theme, onToggleTheme }) {
               </a>
             </li>
             <li>
+           <a href="#kalkulator" className="nav-link" onClick={handleLinkClick}>
+             Kalkulator
+           </a>
+         </li>
+            <li>
               <a href="#quiz" className="nav-link" onClick={handleLinkClick}>
                 Quiz
               </a>
