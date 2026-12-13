@@ -1,16 +1,28 @@
-# React + Vite
+# Samoloty: Concorde & DC-10 (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Responsywna aplikacja internetowa porównująca dwa kultowe samoloty pasażerskie – naddźwiękowego Concorde'a oraz szerokokadłubowego McDonnell Douglas DC-10. Projekt stanowi migrację wcześniejszej strony statycznej do architektury opartej na komponentach React z automatycznym wdrażaniem przez GitHub Actions.
 
-Currently, two official plugins are available:
+## Linki
+* **Repozytorium GitHub:** https://github.com/Luszyn220/Samoloty
+* **Opublikowana strona (GitHub Pages):** https://Luszyn220.github.io/Samoloty/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Wykorzystane technologie
+* React (JSX, `useState`, `useEffect`, `props`)
+* Vite
+* JavaScript (ES6+)
+* HTML5 i CSS3 (Flexbox, CSS Grid, responsywne karty tabel)
+* GitHub Actions i GitHub Pages
 
-## React Compiler
+## Funkcjonalności
+* Podział interfejsu na modularne komponenty (`Header`, `Hero`, `PlaneFilter`, `PlaneSection`, `ComparisonTable`, `Quiz`, `ContactForm`, `Footer`)
+* Dynamiczne filtrowanie konstrukcji lotniczych według kategorii
+* Przełącznik motywu jasnego i ciemnego z zapisem wyboru w przeglądarce
+* Responsywna tabela porównawcza dopasowana do ekranów mobilnych bez poziomego przewijania
+* Interaktywny miniquiz z podsumowaniem wyniku i opcją ponownego rozwiązania
+* Formularz kontaktowy z walidacją danych
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Uruchomienie projektu lokalnie
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Sklonuj repozytorium:
+   ```bash
+   git clone [https://github.com/Luszyn220/Samoloty.git](https://github.com/Luszyn220/Samoloty.git)
